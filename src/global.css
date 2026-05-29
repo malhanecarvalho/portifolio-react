@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #07070c;
+  color: white;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+section {
+  padding: 120px 10%;
+}
+
+.gradient {
+  background: linear-gradient(135deg, #7c3aed, #9333ea, #2563eb);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: #a1a1aa;
+  line-height: 1.8;
+}
+
+.btn {
+  padding: 16px 34px;
+  border-radius: 18px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-4px);
+}
+
+.btn-outline {
+  border: 1px solid #7c3aed;
+  background: transparent;
+  color: white;
+}
+
+.btn-outline:hover {
+  background: #7c3aed;
+}
+
+@media (max-width: 900px) {
+  section {
+    padding: 100px 7%;
+  }
+
+  .title {
+    font-size: 2.3rem;
+  }
+}

@@ -1,0 +1,11 @@
+.about-card {
+  padding: 60px;
+  border-radius: 40px;
+}
+
+.about-card p {
+  color: #a1a1aa;
+  line-height: 2;
+  font-size: 1.1rem;
+  max-width: 800px;
+}
